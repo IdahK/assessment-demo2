@@ -36,7 +36,7 @@ p11:
 
 ### 3. Use Logging
 
-Your existing logging calls will automatically mask sensitive fields:
+Existing logging calls will automatically mask sensitive fields:
 
 ```java
 @Slf4j
